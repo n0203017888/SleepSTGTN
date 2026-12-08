@@ -1,9 +1,7 @@
-# Tested on Python 3.10
+# Tested with Python 3.11, PyTorch 2.11 (CUDA 12.8), one NVIDIA RTX 5090
 torch>=2.4
 numpy>=2.0
 scipy>=1.15
 scikit-learn>=1.7
-networkx>=3.4
 matplotlib>=3.10
 tqdm>=4.67
-wfdb>=4.3

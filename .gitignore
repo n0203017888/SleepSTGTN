@@ -1,25 +1,19 @@
-# --- Data (165 GB of preprocessed PSG cache — never commit) ---
-cache_dataset/
+# --- Data caches and predictions (never commit) ---
+cache_*/
 *.npy
 *.npz
 
-# --- Training artifacts ---
+# --- Training outputs ---
 checkpoints*/
-ckpt_*/
-train_bestweight/
-logs/
-splits/
+runs/
 figures/
-figures_seed22/
+logs/
 *.pt
 *.pth
-history.json
-splits.json
+*.log
 
-# --- Private working notes (kept local) ---
-model.md
-implementation_details.md
-指令.md
+# --- Local only: legacy code, old experiments and notes ---
+archive/
 
 # --- Tooling ---
 .claude/
@@ -40,5 +34,7 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
-# Figures deliberately published in the README are kept under assets/
-!assets/*.png
+# --- Office files (slides, drafts) ---
+*.pptx
+*.docx
+~$*

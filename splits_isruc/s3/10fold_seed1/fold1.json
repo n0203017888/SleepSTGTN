@@ -1,0 +1,17 @@
+{
+  "train": [
+    "isruc_s3_1",
+    "isruc_s3_10",
+    "isruc_s3_2",
+    "isruc_s3_3",
+    "isruc_s3_4",
+    "isruc_s3_5",
+    "isruc_s3_6",
+    "isruc_s3_7",
+    "isruc_s3_9"
+  ],
+  "val": [],
+  "test": [
+    "isruc_s3_8"
+  ]
+}

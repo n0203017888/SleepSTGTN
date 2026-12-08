@@ -19,7 +19,9 @@ def cosine_warmup_scheduler(optimizer, total_steps: int, warmup_steps: int) -> L
         if step < warmup_steps:
             return step / max(1, warmup_steps)
         progress = (step - warmup_steps) / max(1, total_steps - warmup_steps)
-        return 0.5 * (1.0 + math.cos(math.pi * progress))
+        # clamp: if a run takes a few more steps than planned (e.g. seq-to-seq blocks vary
+        # slightly per epoch), stay at 0 instead of letting the cosine climb back up
+        return 0.5 * (1.0 + math.cos(math.pi * min(progress, 1.0)))
 
     # LambdaLR.__init__ calls self.step() once to initialise the LR before any
     # optimizer step has occurred, which triggers a spurious PyTorch UserWarning.
